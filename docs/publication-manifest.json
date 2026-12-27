@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-12-28",
+  "basis": "Final ASEC registered board source and final submitted poster",
+  "source_snapshot": "nav_sensor_board_tx_only / d_ram_local_ticks",
+  "copied_files": [
+    {
+      "path": "rtl/bmp585_acquisition.sv",
+      "source": "production/nav_top/rtl/bmp585_acquisition.sv",
+      "bytes": 11840,
+      "sha256": "dd6a05f86adeda7d1e56d53a96d5a43e35c464858c4ccce66c8ce8fe71c7d2a1",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/bmp585_axi_lite_master.sv",
+      "source": "production/nav_top/rtl/bmp585_axi_lite_master.sv",
+      "bytes": 5514,
+      "sha256": "fe7f67ab9578cbffbf56f8cc61ab24d9aa13d666016750b77c1ea9cb387d5ca1",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/bmp585_frontend.sv",
+      "source": "production/nav_top/rtl/bmp585_frontend.sv",
+      "bytes": 14213,
+      "sha256": "018f4116578e0e1063f7504f6e0b1760f7b449fbe997091051130cf5aaebee99",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/bmp585_frontend_ip.v",
+      "source": "production/nav_top/rtl/bmp585_frontend_ip.v",
+      "bytes": 5594,
+      "sha256": "89d3b24ae51737e9388b3fbf0ba7764dca8f464af24f713243f863e3f7af2f34",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/bmp585_pkg.sv",
+      "source": "production/nav_top/rtl/bmp585_pkg.sv",
+      "bytes": 3366,
+      "sha256": "bf681a286307111a35b5078ed0ab9af99332cd7f06efc2f7e4dd69a14ddd9812",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/bmp585_record_fifo.sv",
+      "source": "production/nav_top/rtl/bmp585_record_fifo.sv",
+      "bytes": 2598,
+      "sha256": "b4bcefed6a311808666cb08932080c75f9fe3f838d3e3d61d4bd951e36fcb19c",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/bmp585_spi_transport.sv",
+      "source": "production/nav_top/rtl/bmp585_spi_transport.sv",
+      "bytes": 6836,
+      "sha256": "99611b5027f1db398ac6084abb180dcb9bca2e857346ecb2d9cffd76359ae84e",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/debug_uart_core.sv",
+      "source": "production/nav_top/rtl/debug_uart_core.sv",
+      "bytes": 15947,
+      "sha256": "d3cb4d95bbc5c67d5c94e7a02544140ca497f2bd6996f2033a5fd05d74ce057a",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/debug_uart_ekf_engine_ip.v",
+      "source": "production/nav_top/rtl/debug_uart_ekf_engine_ip.v",
+      "bytes": 4432,
+      "sha256": "0a486f8788dbff3d120463927dc34acdfbc18e3febe75462bfbb54843e153e61",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/debug_uart_ekf_engine_observer.sv",
+      "source": "production/nav_top/rtl/debug_uart_ekf_engine_observer.sv",
+      "bytes": 15011,
+      "sha256": "cdcf15a3925bd03088660effc4fc9b56208cdb320a4c8b3fec20c849169868d9",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/debug_uart_ekf_engine_pkg.sv",
+      "source": "production/nav_top/rtl/debug_uart_ekf_engine_pkg.sv",
+      "bytes": 11384,
+      "sha256": "9979f9b42a0035a6b9e17e799761b898b989ca0455a6077281068526bcb590ef",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/debug_uart_observation_tap.sv",
+      "source": "production/nav_top/rtl/debug_uart_observation_tap.sv",
+      "bytes": 13768,
+      "sha256": "f43272281a7e66381a879622560b378e7799f1da9f76b4ed9bb0f2bce7060ead",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/debug_uart_pkg.sv",
+      "source": "production/nav_top/rtl/debug_uart_pkg.sv",
+      "bytes": 2158,
+      "sha256": "ae7e51d3ef2f7959904c0fb06184e95894c30f5ffe4cc59a28dde91c01493877",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/debug_uart_tx_8n1.sv",
+      "source": "production/nav_top/rtl/debug_uart_tx_8n1.sv",
+      "bytes": 1410,
+      "sha256": "5154f03e6759fdd8a94df82c3c1779ec664869a5476d3e165670cd30e0899686",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/fpga_stm_link.v",
+      "source": "production/nav_top/rtl/fpga_stm_link.v",
+      "bytes": 6100,
+      "sha256": "08b50586a1137faed4dfe4b47d5ae2bece5aa2e0327631bb7ab21213aed3bd82",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/fpga_stm_link_core.sv",
+      "source": "production/nav_top/rtl/fpga_stm_link_core.sv",
+      "bytes": 24519,
+      "sha256": "fbc2a77f1178ef0065cfa762f17e321aff4305b5bdfe01dfd7e7ce17e3f1a545",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/fpga_stm_link_pkg.sv",
+      "source": "production/nav_top/rtl/fpga_stm_link_pkg.sv",
+      "bytes": 351,
+      "sha256": "0407a9dc11ceecf82491f76582c9922740097fa2d33a50ed97fc5e025a0762cb",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/icm45686_acquisition.sv",
+      "source": "production/nav_top/rtl/icm45686_acquisition.sv",
+      "bytes": 8431,
+      "sha256": "f8fe0ed65dd0241490ffc146165ff998b13b75312656fd7c17de65b612af1722",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/icm45686_axi_lite_master.sv",
+      "source": "production/nav_top/rtl/icm45686_axi_lite_master.sv",
+      "bytes": 5514,
+      "sha256": "d00339f0555a403106806ddb727bca77e7f8dd7c086a2971cf0c359df4a8dc92",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/icm45686_frontend.sv",
+      "source": "production/nav_top/rtl/icm45686_frontend.sv",
+      "bytes": 8013,
+      "sha256": "83e0dce55e3b1ccd339c491195ddfaecd1e93829b83e3df1ef7b9a3cb2553904",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/icm45686_frontend_ip.v",
+      "source": "production/nav_top/rtl/icm45686_frontend_ip.v",
+      "bytes": 5426,
+      "sha256": "dd581af2e53265890e437b1fa5962d5860b746c15b9e734bfc0cc2143f714644",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/icm45686_pkg.sv",
+      "source": "production/nav_top/rtl/icm45686_pkg.sv",
+      "bytes": 5822,
+      "sha256": "ee6fea3631363bd7300a883ff263a07ec6420a0761889e9921868ce11ff6d7eb",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/icm45686_record_fifo.sv",
+      "source": "production/nav_top/rtl/icm45686_record_fifo.sv",
+      "bytes": 3252,
+      "sha256": "9cc5fbc98c02652135c937e6704062e49c1e8776b921459bf90a15c726c8b8b8",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/icm45686_spi_transport.sv",
+      "source": "production/nav_top/rtl/icm45686_spi_transport.sv",
+      "bytes": 6653,
+      "sha256": "8f659078cc268c4444a77abe5564a9417a38726e3f4d17572047706dac19358d",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_audit.sv",
+      "source": "production/nav_top/rtl/max_m10s_audit.sv",
+      "bytes": 16555,
+      "sha256": "f5b4be04f71d441cc35d68105b256fe0019428062c7558f58656fc419ad06a26",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_axi_lite_master.sv",
+      "source": "production/nav_top/rtl/max_m10s_axi_lite_master.sv",
+      "bytes": 5513,
+      "sha256": "ea1d8e940638dd8e814a2eb08fd969bd210ce30ccff0582c89f5933cabc2b036",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_frontend.sv",
+      "source": "production/nav_top/rtl/max_m10s_frontend.sv",
+      "bytes": 5385,
+      "sha256": "2cdee3bf054381f2fd094b9c72e1a4831da087beb0773149e6a213efea1018fe",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_frontend_ip.v",
+      "source": "production/nav_top/rtl/max_m10s_frontend_ip.v",
+      "bytes": 7180,
+      "sha256": "99aaca17711afcd7287894a24534f79f499239b4d767081cf2a689f3c4f4a691",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_nav_records.sv",
+      "source": "production/nav_top/rtl/max_m10s_nav_records.sv",
+      "bytes": 2225,
+      "sha256": "3e78b4a219e5220c1e259febe72f571f503be194b97b8e701a09b37b692ad6b2",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_pkg.sv",
+      "source": "production/nav_top/rtl/max_m10s_pkg.sv",
+      "bytes": 3140,
+      "sha256": "4d6f20fd8ce2dfbd7fa5cccb896378faecd4415b04d40e415a84b4a985f8ef32",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_record_fifo.sv",
+      "source": "production/nav_top/rtl/max_m10s_record_fifo.sv",
+      "bytes": 1495,
+      "sha256": "b4a941559f287620c5e9d5354638ffcdb4d210cf14347e953e9cd99086e04f34",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_uart16550.sv",
+      "source": "production/nav_top/rtl/max_m10s_uart16550.sv",
+      "bytes": 4098,
+      "sha256": "84b91c1c9cb652ff6eaec9fc4289be85e202b05a071ede982b4264066c4dacfd",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_ubx_rx.sv",
+      "source": "production/nav_top/rtl/max_m10s_ubx_rx.sv",
+      "bytes": 7272,
+      "sha256": "61e1b0028b7e806bbc92558e7990719337cff3daa1b6fa8eb227d9e35d923630",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/max_m10s_ubx_tx.sv",
+      "source": "production/nav_top/rtl/max_m10s_ubx_tx.sv",
+      "bytes": 1644,
+      "sha256": "06ccb2bd5ed1050c65433ceb833708eb0b99fe8726fc09ecd807f5abb0f65779",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_acquisition.sv",
+      "source": "production/nav_top/rtl/mmc5603_acquisition.sv",
+      "bytes": 11027,
+      "sha256": "34271aeb653ffc6d8a6772aafc1bed6803c60dd7bec87995ac815edb05e41a3e",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_axi_iic_register_master.sv",
+      "source": "production/nav_top/rtl/mmc5603_axi_iic_register_master.sv",
+      "bytes": 23499,
+      "sha256": "eb9a067bca9fb1647770599882cfc7f0bca4dd38db2b9a9ae9cebc16d016ff09",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_axi_lite_master.sv",
+      "source": "production/nav_top/rtl/mmc5603_axi_lite_master.sv",
+      "bytes": 5513,
+      "sha256": "6adcad5f3544813d3d081914d9680e3e9268a89c9ef58fd89bf796c077e18064",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_capture_scheduler.sv",
+      "source": "production/nav_top/rtl/mmc5603_capture_scheduler.sv",
+      "bytes": 3883,
+      "sha256": "cbf8d05317c5ab73f13476a0a20193b4b3bfcf1ccb12017a20e3514b58e46805",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_frontend.sv",
+      "source": "production/nav_top/rtl/mmc5603_frontend.sv",
+      "bytes": 13167,
+      "sha256": "6483387565cf21f6a17a698e86ed9d71372f640267cc6a0dbd2f39880fa2a4a1",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_frontend_ip.v",
+      "source": "production/nav_top/rtl/mmc5603_frontend_ip.v",
+      "bytes": 3963,
+      "sha256": "bf0e0b564ce859184c8fe9e58ba76d27b904ea12e0b6af315dbbf1071f50c24a",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_record_fifo.sv",
+      "source": "production/nav_top/rtl/mmc5603_record_fifo.sv",
+      "bytes": 2417,
+      "sha256": "22b0e466f29ee34b8a0f51d12b6b683e2fe20f0be40044598bbe550ff380d050",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/mmc5603_tesla_binary32.sv",
+      "source": "production/nav_top/rtl/mmc5603_tesla_binary32.sv",
+      "bytes": 4662,
+      "sha256": "e26fc750e9ddee0ae43f967ae002729503ad7e7132136c8336ae3541e0db7019",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/nav_compute_top_packet_r3_debug400_next.sv",
+      "source": "production/nav_top/rtl/nav_compute_top_packet_r3_debug400_next.sv",
+      "bytes": 12346,
+      "sha256": "e0fd88d7acc6c09bef5d07ce29dfd752a55c5c0cd98376d924cb1dac2605fa8d",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/nav_control_core.sv",
+      "source": "production/nav_top/rtl/nav_control_core.sv",
+      "bytes": 23801,
+      "sha256": "f41ee335bf0f8b2b5a8558f65b16b5a6a01783f3a048976dc3ef323a67fad99d",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/nav_ingress_checked.sv",
+      "source": "production/nav_top/rtl/nav_ingress_checked.sv",
+      "bytes": 9511,
+      "sha256": "7e5589f63489620a382bc6dc7cd18e41cbae8af4e494425e4ec64fbf39aa3ef7",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/nav_native_mapper_checked.sv",
+      "source": "production/nav_top/rtl/nav_native_mapper_checked.sv",
+      "bytes": 2916,
+      "sha256": "c3c3315f3cebd56ec8bec8de96e87fe9b5d7d0e7f0e0134c33d920e6b266ab80",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/nav_sensor_board_tx_only.sv",
+      "source": "production/nav_top/rtl/nav_sensor_board_tx_only.sv",
+      "bytes": 6246,
+      "sha256": "ee6cb9dc794ed6684844400941c896a02b7420059802b721acd60e30ac37e919",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/nav_sensor_top.sv",
+      "source": "production/nav_top/rtl/nav_sensor_top.sv",
+      "bytes": 5181,
+      "sha256": "4625ca3ff29a296b5c99e3ddc7b03fdc78f59050e3f698efc74fad7f782fd890",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/nav_top.sv",
+      "source": "production/nav_top/rtl/nav_top.sv",
+      "bytes": 10074,
+      "sha256": "f9722facf191ecc1c31d8f98e718abc9bf56eabd510612b5529b3c7ec0918339",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_core.sv",
+      "source": "production/nav_top/rtl/packet_core.sv",
+      "bytes": 26042,
+      "sha256": "49b967a3b4acf0a40e76a87475753d38193c1e895737d25a7d78829368155bc5",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_ekf_engine_capture.sv",
+      "source": "production/nav_top/rtl/packet_ekf_engine_capture.sv",
+      "bytes": 7192,
+      "sha256": "002f3d3644d84e129352ef1144f3ae62799afa246f1005946c65d7d85ba09ace",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_ekf_engine_pkg.sv",
+      "source": "production/nav_top/rtl/packet_ekf_engine_pkg.sv",
+      "bytes": 4302,
+      "sha256": "916873dceff7def14b4ef541a980fa34068fc0ce7de4e8fa724323289d3a1c67",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_formatter.sv",
+      "source": "production/nav_top/rtl/packet_formatter.sv",
+      "bytes": 13590,
+      "sha256": "e5df0e898cdc45c6b5076ff74dfc4946c74f1c45a4adac139ca79c1b7432b2d2",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_ip_wrapper.v",
+      "source": "production/nav_top/rtl/packet_ip_wrapper.v",
+      "bytes": 9016,
+      "sha256": "faedafa445bf6fb4da622f6bd27066868c080d065ec6c82a3f3de2f456c976bf",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_link_controller.sv",
+      "source": "production/nav_top/rtl/packet_link_controller.sv",
+      "bytes": 23774,
+      "sha256": "6f68ddd21110f7bb1c52fb9994561743c9947e3d8f120089473720de7c8d6775",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_pkg.sv",
+      "source": "production/nav_top/rtl/packet_pkg.sv",
+      "bytes": 1734,
+      "sha256": "bead261039fc95a47a02d03ac8f64e525660142dd6a5cac1026ab112b0376252",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/packet_types_pkg.sv",
+      "source": "production/nav_top/rtl/packet_types_pkg.sv",
+      "bytes": 5165,
+      "sha256": "8b99a9cbc4e3d90b28fdc79a3659bae1b9ded0cb19ba646b724f897ff930476a",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_ascii_uart.sv",
+      "source": "production/nav_top/rtl/sensor_hub_ascii_uart.sv",
+      "bytes": 21336,
+      "sha256": "cbd6f783755d6d3f0b02f4817e91aac15eed85191913d1085a1acb2eaa8813a2",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_axis_join.sv",
+      "source": "production/nav_top/rtl/sensor_hub_axis_join.sv",
+      "bytes": 3258,
+      "sha256": "9e46814f8713682fa557fdf2fa8b5074504034c07ae164ce9733da59fbb132d2",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_capture.sv",
+      "source": "production/nav_top/rtl/sensor_hub_capture.sv",
+      "bytes": 2398,
+      "sha256": "19221598bdf84a73c0eb80605198988f3a707104754d231ae1c5630c450a39c1",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_catalog_core.sv",
+      "source": "production/nav_top/rtl/sensor_hub_catalog_core.sv",
+      "bytes": 4419,
+      "sha256": "6c3a5588a176f221867e90712390f4beeab3b347d7048c620bc6245ff18e3c1f",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_ip.v",
+      "source": "production/nav_top/rtl/sensor_hub_ip.v",
+      "bytes": 3301,
+      "sha256": "bd08ce204399a59de584b0fb8f41b0d068150dd0dfcfaeb52f56ec1b51d07210",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_pkg.sv",
+      "source": "production/nav_top/rtl/sensor_hub_pkg.sv",
+      "bytes": 3892,
+      "sha256": "fcf9ea8a5f91f6581a63e306c461a58bf2785dc614f9f9fd892396c996eed9b0",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_raw_uart.sv",
+      "source": "production/nav_top/rtl/sensor_hub_raw_uart.sv",
+      "bytes": 5091,
+      "sha256": "f2ef9d31977d7eb827ffc778aa1d209414d1d42a03522b2ac3d342671a04494e",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "rtl/sensor_hub_stream_mux.sv",
+      "source": "production/nav_top/rtl/sensor_hub_stream_mux.sv",
+      "bytes": 2867,
+      "sha256": "08993f66a1f7ab8a492eea744257b592f8fef9074f5d3b9985269fea758552d0",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "constraints/arty_a7_tx_only_pins.xdc",
+      "source": "production/nav_top/constraints/arty_a7_tx_only_pins.xdc",
+      "bytes": 2818,
+      "sha256": "daf6070ece618cb006e2bbe44679b54bd959cf8f3b644d19a0802255b12c9a52",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "firmware/stm32/FPGA_Link.c",
+      "source": "FPGA_ELECTRA_AVIONICS/FPGA_ELECTRA_AVIONICS/Drivers/FPGA_Link/FPGA_Link.c",
+      "bytes": 25574,
+      "sha256": "d7ba100e939fc22925741743633d1ec0857b81fb50bdce69df866d00084db344",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "firmware/stm32/FPGA_Link.h",
+      "source": "FPGA_ELECTRA_AVIONICS/FPGA_ELECTRA_AVIONICS/Drivers/FPGA_Link/FPGA_Link.h",
+      "bytes": 7920,
+      "sha256": "4bd4dbe37d23bdc48f113f783ba599c3ae4270480c401a590828a84c1c524957",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "tools/live_monitor.py",
+      "source": "production/tools/live_monitor.py",
+      "bytes": 11718,
+      "sha256": "251cf8f166aa7032d3d784824a9629abc6ef09db22567355e2ee7e1bdc948eda",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "tools/parsers/decode_trace.py",
+      "source": "production/tools/parsers/decode_trace.py",
+      "bytes": 11503,
+      "sha256": "ac6601d78c5578d20e9a0bb99fa01fd5622f41947154382844729eeea8018eff",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "tools/parsers/minimal_debug_packet.py",
+      "source": "production/tools/parsers/minimal_debug_packet.py",
+      "bytes": 3164,
+      "sha256": "ca2681045e9109f99cf261500471b46cd3df638552b6c91548a29ca7e59fdcd6",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "docs/poster/navigation-accelerator-poster.pdf",
+      "source": "Final submitted research poster",
+      "bytes": 1386156,
+      "sha256": "76e0d22cd06f14b60955ce05431b85d133578360367e8eb88039c60b3e958daf",
+      "mode": "byte-identical-copy"
+    },
+    {
+      "path": "docs/images/poster.png",
+      "source": "Rendered preview of the submitted poster",
+      "bytes": 1194736,
+      "sha256": "2a5a91c61b6acae50974819e95af7c4c0e40a8ccd6215db25157ff683b60f6b9",
+      "mode": "byte-identical-copy"
+    }
+  ],
+  "derived_material": [
+    "README and docs prose",
+    "ip/configuration/*.json",
+    "results/*.json",
+    "results/vivado-report-excerpt.txt"
+  ],
+  "scope": "Reviewed common source/results bundle, excluding external/vendor implementations."
+}

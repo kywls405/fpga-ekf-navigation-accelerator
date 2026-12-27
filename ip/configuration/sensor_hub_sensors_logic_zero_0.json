@@ -1,0 +1,13 @@
+{
+  "module": "sensor_hub_sensors_logic_zero_0",
+  "component": "xilinx.com:ip:xlconstant:1.1",
+  "vivado": "2024.2",
+  "part": "xc7a100tcsg324-1",
+  "component_parameters": {
+    "Component_Name": "sensor_hub_sensors_logic_zero_0",
+    "CONST_WIDTH": "1",
+    "CONST_VAL": "0"
+  },
+  "source_sha256": "2cbcefb4b461f24e458b08ab5895e7e806b2774831e27b918056f0906a466c9d",
+  "purpose": "Configuration reference, not a generated IP implementation or executable recreation script."
+}

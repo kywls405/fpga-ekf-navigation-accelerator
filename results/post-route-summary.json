@@ -1,0 +1,56 @@
+{
+  "device": "xc7a100tcsg324-1",
+  "tool": "Vivado 2024.2",
+  "top": "nav_sensor_board_tx_only",
+  "stage": "post-route",
+  "clock_mhz": 100,
+  "selection": "d_ram_local_ticks",
+  "lut": {
+    "used": 49821,
+    "available": 63400,
+    "percent": 78.58,
+    "logic": 45424,
+    "distributed_ram": 4192,
+    "shift_register": 205
+  },
+  "ff": {
+    "used": 64705,
+    "available": 126800,
+    "percent": 51.03
+  },
+  "bram18k_equivalent": {
+    "used": 59,
+    "available": 270,
+    "percent": 21.85
+  },
+  "physical_block_ram": {
+    "ramb36": 28,
+    "ramb18": 3,
+    "bram36_equivalent": 29.5
+  },
+  "dsp": {
+    "used": 31,
+    "available": 240,
+    "percent": 12.92
+  },
+  "timing": {
+    "wns_ns": 0.099,
+    "tns_ns": 0.0,
+    "setup_failing_endpoints": 0,
+    "whs_ns": 0.013,
+    "ths_ns": 0.0,
+    "hold_failing_endpoints": 0,
+    "wpws_ns": 3.75
+  },
+  "evidence": {
+    "timing_summary.rpt": {
+      "source": "test/nav_top/board_candidate_20261107_tx_only/native/016_rebuild_d_ram_local_ticks/timing_summary.rpt",
+      "sha256": "cf4bdd96b73a067f54cf240f912b7e7c556840e58bffda0372e6ce55e051d5af"
+    },
+    "utilization.rpt": {
+      "source": "test/nav_top/board_candidate_20261107_tx_only/native/016_rebuild_d_ram_local_ticks/utilization.rpt",
+      "sha256": "f0ed8bc6a79af43fcc9b28da1079657011642038927682292a572f300cddd35f"
+    }
+  },
+  "scope": "Constrained internal timing after routing. No implementation was rerun for publication."
+}

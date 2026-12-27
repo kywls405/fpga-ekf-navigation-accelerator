@@ -1,0 +1,23 @@
+{
+  "module": "sensor_hub_sensors_gnss_uart_0",
+  "component": "xilinx.com:ip:axi_uart16550:2.0",
+  "vivado": "2024.2",
+  "part": "xc7a100tcsg324-1",
+  "component_parameters": {
+    "C_EXTERNAL_XIN_CLK_HZ": "25000000",
+    "C_EXTERNAL_XIN_CLK_HZ_d": "25",
+    "C_HAS_EXTERNAL_RCLK": "0",
+    "C_HAS_EXTERNAL_XIN": "0",
+    "C_IS_A_16550": "16550",
+    "C_S_AXI_ACLK_FREQ_HZ_d": "100.0",
+    "C_S_AXI_ACLK_FREQ_HZ": "100000000",
+    "Component_Name": "sensor_hub_sensors_gnss_uart_0",
+    "BASE_USER": "1",
+    "C_USE_MODEM_PORTS": "1",
+    "C_USE_USER_PORTS": "1",
+    "USE_BOARD_FLOW": "false",
+    "UART_BOARD_INTERFACE": "Custom"
+  },
+  "source_sha256": "1e7533b9f531cf54ba7d350e2b18076780c0f9957a32ead2168e8b454a40ec4c",
+  "purpose": "Configuration reference, not a generated IP implementation or executable recreation script."
+}

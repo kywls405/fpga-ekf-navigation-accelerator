@@ -1,0 +1,447 @@
+{
+  "registered_final_project_file_count": 198,
+  "registered_by_extension": {
+    ".xci": 17,
+    ".v": 93,
+    ".sv": 58,
+    ".dat": 29,
+    ".xdc": 1
+  },
+  "copied_user_rtl": 65,
+  "excluded_rtl": [
+    {
+      "name": "all_hls_nav_top.v",
+      "reason": "external-ekf-core",
+      "sha256": "f14f3f1ea60f1134ec2c8c90c29bb98f10b4e642faab95bf90cf163cc1a37f11"
+    },
+    {
+      "name": "all_hls_nav_top_bitselect_1ns_32ns_32ns_1_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "74b414f8bf85b0c8d10aa602b709920660e7676a683efb562cd8e8b9f8529c62"
+    },
+    {
+      "name": "all_hls_nav_top_bitselect_1ns_32ns_9ns_1_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "8cc85cb8a74ef0fe6250734ed61431807ba7cffe3f0b99ce159bd819283678c1"
+    },
+    {
+      "name": "all_hls_nav_top_faddfsub_32ns_32ns_32_7_full_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "ebca459dc2d0c396939e767485ef1ea18b9268a9cd23611d59b165a9f4ae80ca"
+    },
+    {
+      "name": "all_hls_nav_top_fcmp_32ns_32ns_1_2_no_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "c148abdc9eacae3469a06c6fe610ba5c85a3356abac57d97272f135eb5694b1c"
+    },
+    {
+      "name": "all_hls_nav_top_fdiv_32ns_32ns_32_16_no_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "d7d7677511a67552aa905de0c62a7dfd7da4310813d16c0fcd6b4f72caaefe5a"
+    },
+    {
+      "name": "all_hls_nav_top_fmul_32ns_32ns_32_4_max_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "fe09025e5a69945d48861bc94a94b85da7bea7d9c6e99fb53f1402ddb0810d8d"
+    },
+    {
+      "name": "all_hls_nav_top_fptrunc_64ns_32_2_no_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "cc41d11b9e3a83eb1c7b69d9161e7cc1cecf6d330d98cc8edf66540cd1f523ab"
+    },
+    {
+      "name": "all_hls_nav_top_fsqrt_32ns_32ns_32_16_no_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "36c1aa475934b8ea2992668d5c6e372260e1e6b9c7980f949a9182fec61b4cdb"
+    },
+    {
+      "name": "all_hls_nav_top_fsub_32ns_32ns_32_7_full_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "18e07368d44866e518dbe0d9206f3ce040a81580254f9dca191f12ca95af79fe"
+    },
+    {
+      "name": "all_hls_nav_top_lt.v",
+      "reason": "external-ekf-core",
+      "sha256": "856122e4d49711b0f5b1d98870777f03dd8a0bbe9a8e23f7d0a3561c92f59f71"
+    },
+    {
+      "name": "all_hls_nav_top_mac_muladd_16ns_16ns_16ns_32_2_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "99f9cf9c8a53a5483611aac1127b0dd15ca8284806f29e977fe39c9bdd6835f5"
+    },
+    {
+      "name": "all_hls_nav_top_mac_muladd_5ns_5ns_12ns_12_4_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "5ecc9a978f639d5291de603e5fb25f005e3759663607799e70a91cfd06b54617"
+    },
+    {
+      "name": "all_hls_nav_top_mac_muladd_6ns_5ns_12ns_12_4_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "1a4f7fd2f24b2de9dc128abadbd45ead8630c3c14eb6eacae1fd50ea1483735d"
+    },
+    {
+      "name": "all_hls_nav_top_mac_muladd_9ns_5ns_12ns_12_4_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "4c4fc61f8e923032c71dca48fffdb4ab77d5b001d3a8ed50df53eeb79d637469"
+    },
+    {
+      "name": "all_hls_nav_top_math_library.v",
+      "reason": "external-ekf-core",
+      "sha256": "5e82eb2ea0615b2f0b117280cd21ccb4f5e30fd1d441237f5ab9b5a0309616b0"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine.v",
+      "reason": "external-ekf-core",
+      "sha256": "3e54f8177ec1055c2e2b869e6ac9291cd3fffb57177c55e99f409b9ade1022ba"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathCode_ROM_1P_BRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "639cfe61aba16e5d894fb1435ff14b8e8c280dd29c03d3f49fe3b75f9d2c34b3"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathCoefficientHigh_ROM_1P_BRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "94b92de9e2950a391be84b275580e452fbde78297773821269b793f00196752b"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathCoefficientLow_ROM_1P_BRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "fd6e7693fd2c71e0b39d23972d4d9b4a348b274be6699c6d51d96910d6cf1154"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathCoefficientMiddle_ROM_1P_BRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "7f9cd28f2103c5b385414b5bea60b6990c2cadbfa138ef0a87d296af3b841d9c"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathCosine_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "c2b81f0be2eda5ea58b6a27b8dbe3488d37bb3aa105c6b002337c2851a8a6d51"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathEntry_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "f8635079a5dcf265c55671fe00bc966dc22be24e45e258719f1c9765aca356eb"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathHasSecond_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "1248fa70fbe389ce6e581415e6f0041816c45b086c22a6684a4a3a0483dfa68d"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathInitCount_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "0321694642a66c816b4373e98a2cab12f05bc2eca6eee69be91a4089f1871ecb"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathInitEntry_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "9e776e62c2581e8d7a1860f53f47336a441726f45c2ae1118e8250deaf7e3592"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathInput_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "8e7c2336d5cd430b573be2ffe2ebeb66a1897d433b91b45accd91a86633e64ee"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathInputWidth_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "887ddd8f41f056c9d5498952b76e271ee7af1cf8616fa18736e584b797714ab6"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathLiterals_ROM_1P_LUTRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "a9fd6afe03827ca48f7b3d740fb4e44a1a09b8c90e8f84381071bda0d2717b2e"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathPatterns_ROM_1P_LUTRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "aedf44dba4f415c5cc77251e365a3e40070fd65034ea4c4c8f9b2f24d9eca02d"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathRegisterWords_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "96fb5e06e60728a5dca3debdaecc5b5de330927da37e7fbd0fa876212eadcca0"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathSecondInput_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "7477dc5eafed55e5b95621f761c19f99102380cf3736e1135157948d3ac792b9"
+    },
+    {
+      "name": "all_hls_nav_top_math_library_engine_MathSecondWidth_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "ea7f2b7634f16b9a88879c0842b3ea886a75a8af64732afc4f37af49c87bfa5d"
+    },
+    {
+      "name": "all_hls_nav_top_mul_11ns_5ns_16_2_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "27f43d7a24dc02d3ba323612287f43a1ef306e6bf667bc4fec7c2616c0800947"
+    },
+    {
+      "name": "all_hls_nav_top_mul_12s_6ns_12_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "58a870475fe43ee69607120fb81f40297252075df66863c0a95d399662d142d7"
+    },
+    {
+      "name": "all_hls_nav_top_mul_16ns_16ns_32_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "e1ae1e2ae61199e5579a05a17547fb8bd97fd6416c51dc7daaf8a9cb8a7c3406"
+    },
+    {
+      "name": "all_hls_nav_top_mul_16ns_6ns_21_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "5557a860ad4d1b2f2f02562f6248a4522cb8b35e7922de4be732bc91f87bf7f2"
+    },
+    {
+      "name": "all_hls_nav_top_mul_32s_6ns_32_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "cb44cba5f4390096dcc7ec94ba48e995760dc5b8d46b352fd032e3a896e1b438"
+    },
+    {
+      "name": "all_hls_nav_top_mul_32s_9ns_32_2_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "cb41811bbf4b06412e4e65fa0406fa8386e1c408a6526cd2fca0edd8fb786b5a"
+    },
+    {
+      "name": "all_hls_nav_top_mul_5ns_16ns_21_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "f601e47c11babaec42db65842fc736584c78233b83231639a575897d80785ece"
+    },
+    {
+      "name": "all_hls_nav_top_mul_8ns_6ns_10_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "fbc3c0e2011dd86a12cc40d5f5caf5c5c64cb26fa8fe558132ca50448f46503c"
+    },
+    {
+      "name": "all_hls_nav_top_mul_8ns_6ns_12_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "98d54c0939350318f6ed146de237651afaa75aaebfd79b0c1b9c04f79c7871a1"
+    },
+    {
+      "name": "all_hls_nav_top_partset_128ns_128ns_32ns_32ns_128_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "2dcfbab1cdf7a2db23316e0e4c6b847601b7bd2e01728bd572a4fa9a09314be0"
+    },
+    {
+      "name": "all_hls_nav_top_run.v",
+      "reason": "external-ekf-core",
+      "sha256": "3abead19f9bb657c0f58b6ab62800bb37fcd360fd4da65b53f2295be36c8b746"
+    },
+    {
+      "name": "all_hls_nav_top_run_accumulator_RAM_2P_LUTRAM_1R1W.v",
+      "reason": "external-ekf-core",
+      "sha256": "a76abd20cbf32e7c4fd2676b190f3c5801b52a9e99fe2b8ad9d6f6f3ec4fbe1b"
+    },
+    {
+      "name": "all_hls_nav_top_run_cell_row_RAM_2P_LUTRAM_1R1W.v",
+      "reason": "external-ekf-core",
+      "sha256": "98175c5bf0429056576897934553aaada82788f8d5fe85889743f1d088ca2bed"
+    },
+    {
+      "name": "all_hls_nav_top_run_hls_nav_detail_pool_high_RAM_T2P_BRAM_1R1W.v",
+      "reason": "external-ekf-core",
+      "sha256": "34b0aaf8cf78281a20a899fd5209585c08602f325eab1eac6c3b3ef241d9f82b"
+    },
+    {
+      "name": "all_hls_nav_top_run_hls_nav_detail_pool_low_RAM_T2P_BRAM_1R1W.v",
+      "reason": "external-ekf-core",
+      "sha256": "90071b07a581757661e50626e99b8bf5c7cb33dd50d6aa861dcc2a3fc180a6e7"
+    },
+    {
+      "name": "all_hls_nav_top_run_identity_present_RAM_2P_LUTRAM_1R1W.v",
+      "reason": "external-ekf-core",
+      "sha256": "ce5ec8463fe31e4fbfdb2aedb71621bd2fbf67f72aa0cc10ca5957f71596402b"
+    },
+    {
+      "name": "all_hls_nav_top_run_NavProgramHigh_ROM_1P_BRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "0fa77c84937cf066ef9bf67e3d62dd39b4cbdd83c08fdc08e5664cb4fbd743b6"
+    },
+    {
+      "name": "all_hls_nav_top_run_NavProgramLower_ROM_1P_BRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "bd5552e008ebda1c7d18a880283176e5481c030d61a84dae36423488915772a1"
+    },
+    {
+      "name": "all_hls_nav_top_run_NavProgramUpper_ROM_1P_BRAM_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "a051cf0e39e72d50a9d67582ead92b39e2895adef099a418564ce43747469788"
+    },
+    {
+      "name": "all_hls_nav_top_run_opcodes_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "8fae07f0343312f88e05b9e12f49701b01b77fa09860b14cdc65fecd3b5c57a6"
+    },
+    {
+      "name": "all_hls_nav_top_run_run_bases_1_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "2a9aea920945dc9a199df403a4f9ceeee323fb862344eb868d9c3e15035539d5"
+    },
+    {
+      "name": "all_hls_nav_top_run_run_bases_2_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "bd85e19d0ddff5b82c8c5f870151e69e0e08aeec4737644763f5e551a4c059f0"
+    },
+    {
+      "name": "all_hls_nav_top_run_run_bases_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "93f7fa0cc99920983daf9640a8ccdfb30897fd444bdb46d8890f7dab8b5bac2d"
+    },
+    {
+      "name": "all_hls_nav_top_run_run_strides_3_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "13d03dd39756c8de2be677c01c66e4de321d007782c62fe1ba42959536f39c69"
+    },
+    {
+      "name": "all_hls_nav_top_run_run_strides_4_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "1f619fdcd2d408e43f9bf2ced9ea507642a7056e4f7c14665935cb6f680d53de"
+    },
+    {
+      "name": "all_hls_nav_top_run_run_strides_ROM_AUTO_1R.v",
+      "reason": "external-ekf-core",
+      "sha256": "2b6e534f9dc56790031fcfd776348434806d435ea23791195876829e61b3b1dd"
+    },
+    {
+      "name": "all_hls_nav_top_run_terms_RAM_2P_LUTRAM_1R1W.v",
+      "reason": "external-ekf-core",
+      "sha256": "dca044af7ed788ff957982902e73dd7acf76b0b63d90bfa37ad450769327a0af"
+    },
+    {
+      "name": "all_hls_nav_top_sitodp_32ns_64_6_no_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "0bfc22d7df86810f0745f3d13ece5f1674875aca263a90950fd7db81317a4da9"
+    },
+    {
+      "name": "all_hls_nav_top_sitofp_64ns_32_6_no_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "4d7f2cd5f1b2d9895d0281ed17b401a45c604bb313b72aa8bc432338493848d2"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_11_4_12_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "78327a3af9976a3b8c1ed87559f151ca0f5f91ad64eff4e4423d987f9a2f4af7"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_11_4_16_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "d2706df882d79a731a57e107c78069a246659a351f94e944dad6d92684d05c5e"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_11_4_6_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "e9e3d3580777745d3a0927730260ae2ff9d9b54d3c9de846809aa13f94117a5d"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_13_5_12_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "bea3083f7ccb5d4ccc14bf4a858639390a250c4c636671192b562b1ea4833506"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_17_4_14_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "72ee2df1eb41a11353db8a9dbd7ae394d8d49e1a5ff2c0b58446f8aced3701f2"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_43_5_1_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "ec0bdb426592f6751144d74a34d4e2a439161c9e61456d9672b8f3c435b51dd9"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_43_5_8_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "38c41bfa5988c09721f0847d50f15fccfc659e9a09f846cd7025130ca7f41e33"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_65_5_12_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "b7d72b6757fa48df7e33a8f9d55fc7c20cf2a8ae5102edf23842ac3d37d9eaeb"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_7_2_1_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "d1aff83f067a53d764489052e4e89bfc4cfb53fbf5d1d3d32972caee5917a36b"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_7_2_32_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "243d46ce50c3263334b736291b44f1a9c1c56ddcc15e95df8c316c5448326cad"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_7_2_5_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "02fd3d5a77b3975cecc8b2bd54ba1edc8a5f0d5580aae9d980c152211db1d4d9"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_7_2_6_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "282365f3654598a03f115622edb8564ae818c7ba27adf49ef6c7e8a3cb285b8f"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_9_3_32_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "12cbd8a60018641a3b7d3cb0f0d1d5c8775244b4302da80be3442e6458e80d67"
+    },
+    {
+      "name": "all_hls_nav_top_sparsemux_9_3_9_1_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "16e53cf454e09bc2acd80254a8bb80d1c5fd250af93b3971db928f10e9b42fde"
+    },
+    {
+      "name": "all_hls_nav_top_uitofp_64ns_32_6_no_dsp_1.v",
+      "reason": "external-ekf-core",
+      "sha256": "e763fb014fff7979e814856f4e20a6a3cc5e7700041287db69b682b59e825f45"
+    },
+    {
+      "name": "all_hls_nav_top_word_math_step.v",
+      "reason": "external-ekf-core",
+      "sha256": "df141898460f9970b1758afa066c0f6136d76a9cda81934e4282bb41f27e64ec"
+    },
+    {
+      "name": "all_hls_nav_top_word_ram_access.v",
+      "reason": "external-ekf-core",
+      "sha256": "dbf275160d508bb23199ea7e4d138e8a6936f9a82bf6dc28998727a15183e4f1"
+    },
+    {
+      "name": "all_hls_nav_top_word_ram_access_registers_RAM_1P_BRAM_1R1W.v",
+      "reason": "external-ekf-core",
+      "sha256": "517e458ab10bed38285d4473f4bcc56dd17bca817b57b589e0be5e5c783a3404"
+    },
+    {
+      "name": "sensor_hub_sensors.v",
+      "reason": "vivado-generated-integration-wrapper",
+      "sha256": "96a08ac58b8f2640b363d1c8774782012f9cb34f30380953bae58275a87ada27"
+    },
+    {
+      "name": "sensor_hub_sensors_baro_frontend_0.v",
+      "reason": "vivado-generated-integration-wrapper",
+      "sha256": "40aa6ab829584caec8da359a681b94bb4b782623dc38071b0a48af2e96ae2ecb"
+    },
+    {
+      "name": "sensor_hub_sensors_gnss_frontend_0.v",
+      "reason": "vivado-generated-integration-wrapper",
+      "sha256": "79eebda2536c736b1ca41e883ccb84437932c565f0128bec870b8ed83a9c69c3"
+    },
+    {
+      "name": "sensor_hub_sensors_imu_frontend_0.v",
+      "reason": "vivado-generated-integration-wrapper",
+      "sha256": "44b38ad3650b56c08b1672b79ae4f83acef62a835768df462215f9dc483c5b2d"
+    },
+    {
+      "name": "sensor_hub_sensors_mag_frontend_0.sv",
+      "reason": "vivado-generated-integration-wrapper",
+      "sha256": "545a079fe4fe40542e73ded14b0d9384a8cc9f1a0b9c3ac7a7897f6133d88b0c"
+    },
+    {
+      "name": "sensor_hub_sensors_wrapper.v",
+      "reason": "vivado-generated-integration-wrapper",
+      "sha256": "ce1db4660e4eb454234f91280e475fa0de2d04045f76902adc33ad07eab1ce41"
+    }
+  ],
+  "external_rom_files": 29,
+  "external_ekf_xci_files": 10,
+  "sensor_and_vio_configuration_references": 7,
+  "note": "Reviewed project-owned sources are included. Generated implementations and the separately supplied C94 core remain dependencies."
+}

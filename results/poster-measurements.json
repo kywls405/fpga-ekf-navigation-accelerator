@@ -1,0 +1,73 @@
+{
+  "source": "docs/poster/navigation-accelerator-poster.pdf",
+  "poster_sha256": "76e0d22cd06f14b60955ce05431b85d133578360367e8eb88039c60b3e958daf",
+  "latency_us": [
+    {
+      "operation": "IMU prediction",
+      "baseline_mcu": 1953.1,
+      "fpga": 284.41
+    },
+    {
+      "operation": "GNSS update",
+      "baseline_mcu": 2215.76,
+      "fpga": 807.63
+    },
+    {
+      "operation": "Barometer update",
+      "baseline_mcu": 1207.42,
+      "fpga": 332.59
+    },
+    {
+      "operation": "Magnetometer update",
+      "baseline_mcu": 1773.3,
+      "fpga": 663.61
+    }
+  ],
+  "mcu_cpu_utilization_percent": {
+    "baseline": 69.2,
+    "fpga_assisted": 27.47,
+    "difference_percentage_points": 41.73
+  },
+  "imu_period_us": 625,
+  "nominal_state_and_covariance_prediction_cycles": 28441,
+  "covariance_shape": [
+    21,
+    21
+  ],
+  "nominal_state_components": 22,
+  "ground_reference": "Pixhawk RTK",
+  "common_ground_interval_s": 1013.7,
+  "ground_rmse": [
+    {
+      "metric": "horizontal_position_m",
+      "baseline": 1.655,
+      "fpga": 1.639
+    },
+    {
+      "metric": "vertical_position_m",
+      "baseline": 2.001,
+      "fpga": 2.101
+    },
+    {
+      "metric": "position_3d_m",
+      "baseline": 2.597,
+      "fpga": 2.644
+    },
+    {
+      "metric": "velocity_3d_m_per_s",
+      "baseline": 0.133,
+      "fpga": 0.123
+    },
+    {
+      "metric": "roll_deg",
+      "baseline": 0.484,
+      "fpga": 0.404
+    },
+    {
+      "metric": "pitch_deg",
+      "baseline": 0.614,
+      "fpga": 0.628
+    }
+  ],
+  "scope": "Poster-reported measurements. Kernel latency is not end-to-end mixed-sensor worst-case latency or sustained throughput."
+}
