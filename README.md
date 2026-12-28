@@ -2,6 +2,12 @@
 
 FPGA-assisted navigation for small launch vehicles, developed at Konkuk University. An Artix-7 acquires and timestamps four sensors, runs initialization and an EKF engine, and streams navigation packets to an STM32. The MCU retains mission management, telemetry, and logging responsibilities.
 
+[![Published FPGA–MCU navigation architecture, extracted from the research poster](docs/images/system-architecture.webp)](docs/images/system-architecture.webp)
+
+*Published FPGA–MCU navigation architecture, extracted from the research poster.*
+
+[Architecture](docs/architecture.md) · [Validation](docs/validation.md) · [Research poster](docs/poster/navigation-accelerator-poster.pdf)
+
 **Final integrated design: 100 MHz after routing, 78.58% LUT utilization, and 284.41 us nominal-state plus covariance prediction.**
 
 [Research poster](docs/poster/navigation-accelerator-poster.pdf) | [Architecture](docs/architecture.md) | [Validation](docs/validation.md) | [Build dependencies](docs/build-and-dependencies.md) | [한국어 소개](docs/README.ko.md)
